@@ -1,0 +1,20 @@
+{
+  "name": "tomato-ai-support",
+  "version": "1.0.0",
+  "description": "AI-powered customer support chatbot using Node.js and OpenRouter",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["AI", "customer-support", "OpenRouter"],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "openai": "^7.65.0"
+  }
+}
